@@ -10,8 +10,8 @@ Innovation percentage declaration (Alicia C. Lacy, November 10, 2026): 80% human
 - **Model name on record:** alicia-c-lacy/udab
 - **Ollama account:** notableradio (notableradio@icloud.com) — on Ollama it publishes under her account namespace as **notableradio/udab**
 - **Base model:** glm-5.3-flash — the model her Ollama account verifiably runs (first real reply received December 8, 2026, through the secure connector)
-- **Source package:** `~/workspace/maat-build/packages/udab/` (PACKAGE.md, December 8, 2026) — GitHub repository AliciaCLacy/UNITED-AFRICAN-DIASPORA-BLOCKCHAIN--UDAB (private), 5 files packaged, 2 commits (first 2025-11-14, last 2025-12-03)
-- **Definition file:** `Modelfile`, beside this card, in `~/workspace/maat-build/models/udab/`
+- **Source package:** (PACKAGE.md, December 8, 2026) — GitHub repository AliciaCLacy/UNITED-AFRICAN-DIASPORA-BLOCKCHAIN--UDAB (private), 5 files packaged, 2 commits (first 2025-11-14, last 2025-12-03)
+- **Definition file:** `Modelfile`, beside this card
 
 ## What the model carries
 
